@@ -1,0 +1,177 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NexaMark E‑Card</title>
+  <style>
+    :root {
+      --bg: #0f0f14;
+      --card: #181824;
+      --accent: #b388ff;
+      --text: #f4f4f8;
+      --muted: #bdbdd7;
+    }* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', system-ui, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0f0f14, #141428);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+header {
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  font-size: 1.6rem;
+  color: var(--accent);
+}
+
+nav a {
+  color: var(--muted);
+  margin-left: 20px;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: var(--accent);
+}
+
+section {
+  padding: 80px 40px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.hero {
+  text-align: center;
+  padding-top: 100px;
+}
+
+.hero h2 {
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  color: var(--muted);
+  max-width: 700px;
+  margin: auto;
+  font-size: 1.1rem;
+}
+
+.card {
+  background: var(--card);
+  padding: 30px;
+  border-radius: 18px;
+  margin-top: 40px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+h3 {
+  color: var(--accent);
+  margin-bottom: 15px;
+  font-size: 1.8rem;
+}
+
+.services li {
+  list-style: none;
+  margin-bottom: 12px;
+  color: var(--muted);
+}
+
+.contact p {
+  margin-bottom: 10px;
+  color: var(--muted);
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .hero h2 {
+    font-size: 2.1rem;
+  }
+  header {
+    flex-direction: column;
+  }
+  nav {
+    margin-top: 10px;
+  }
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo img {
+  height: 250px;
+  width: auto;
+}
+  
+</style>
+</head>
+<body>  <!-- HEADER -->  
+<header>
+  <div class="logo">
+    <img src="logo.png" alt="NexaMark Logo">
+    <h1>NexaMark E-Card</h1>
+  </div>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>  
+<!-- HOME -->  <section id="home" class="hero">
+    <h2>Digital Invitations & Smart Marketing</h2>
+    <p>
+      We design beautiful online invitation cards for events and power brands with creative digital marketing solutions.
+    </p><div class="card">
+  <h3>What We Do</h3>
+  <ul class="services">
+    <li>✨ Custom E‑Card & Online Invitation Design</li>
+    <li>🎉 Event Invitations (Weddings, Birthdays, Corporate)</li>
+    <li>📢 Digital Marketing & Brand Promotion</li>
+    <li>🎨 Creative Visual & Social Media Designs</li>
+  </ul>
+</div>
+
+  </section>  <!-- ABOUT -->  <section id="about">
+    <div class="card">
+      <h3>About NexaMark</h3>
+      <p>
+        NexaMark E‑Card specializes in crafting aesthetic, modern, and share‑ready digital invitation cards for every occasion.
+        Along with invitations, we help businesses grow their online presence through smart and creative digital marketing.
+      </p>
+      <br />
+      <p>
+        Our goal is simple: make your first impression unforgettable.
+      </p>
+    </div>
+  </section>  <!-- CONTACT -->  <section id="contact">
+    <div class="card contact">
+      <h3>Contact Us</h3>
+      <p>Email: nyasangap@gmail.com</p>
+      <p>Phone / WhatsApp: +255 759 768 284</p>
+      <p>Instagram: _nexamark</p>
+    </div>
+  </section>  <footer>
+    © 2026 NexaMark E‑Card. All rights reserved.
+  </footer></body>
+</html>
